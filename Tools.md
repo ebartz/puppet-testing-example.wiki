@@ -1,1 +1,11 @@
-
+* [GitLab](https://about.gitlab.com/)
+* [Puppet](https://puppet.com/)
+* [Foreman](https://theforeman.org/)
+* [Hammer CLI](https://github.com/theforeman/hammer-cli)
+* [r10k](https://github.com/puppetlabs/r10k)
+* [GitLab CI](https://about.gitlab.com/features/gitlab-ci-cd/)
+* [puppet-lint](http://puppet-lint.com/)
+* [Puppet Testing](https://puppet.com/blog/verifying-puppet-checking-syntax-and-writing-automated-tests)
+* [SonarQube](https://www.sonarqube.org/)
+* [SonarQupe Puppet](https://github.com/iwarapter/sonar-puppet)
+* [GIT](https://git-scm.com/)
